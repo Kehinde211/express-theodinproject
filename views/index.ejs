@@ -1,0 +1,12 @@
+<html>
+    <head>
+        <title>HomePage</title>
+    </head>
+    <body>
+        <%- include('content', {message: messages }) %>
+        <ul>
+            <% messages.forEach((message) => { %> 
+            <%- include('message', {message: message}); %>})
+        </ul>
+    </body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><%= title || "New Message" %></title>
+</head>
+<body>
+  <h1><%= heading || "Create a New Message" %></h1>
+  
+  <form method="POST" action="/new">
+    <div>
+      <label for="author">Your Name:</label>
+      <input 
+        type="text" 
+        id="author" 
+        name="author" 
+        value="<%= typeof author !== 'undefined' ? author : '' %>" 
+        required
+      >
+    </div>
+
+    <div>
+      <label for="message">Message:</label>
+      <input 
+        type="text" 
+        id="message" 
+        name="message" 
+        value="<%= typeof message !== 'undefined' ? message : '' %>" 
+        required
+      >
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
